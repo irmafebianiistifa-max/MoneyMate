@@ -1,5 +1,5 @@
 Nama  : Irma Febiani Istifa
-NIM   : SSI202303499
+NIM   : STI202303499
 
 MoneyMate adalah aplikasi manajemen keuangan berbasis Flutter
 yang memiliki fitur:
